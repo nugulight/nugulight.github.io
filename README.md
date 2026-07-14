@@ -1,2 +1,13 @@
-# nugulight.github.io
-My personal website
+# ✨ NuguLight
+
+> 一束属于我们的光。
+
+## 关于这个名字
+**Nugu** 取自我和好朋友名字的首字母缩写。
+**Light** 象征着明亮与希望。
+我们将它组合在一起，创造了 **NuguLight**。
+
+## 关于这个项目
+这是我用来记录生活、分享技术和展示作品的个人网站。目前正在持续建设中... 🚧
+
+Stay tuned!
